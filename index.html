@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestor</title>
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/responsive.css">
+</head>
+<body>
+
+<h1>Gestor de tareas</h1>
+
+<form id="form">
+    <input type="text" id="desc" placeholder="Descripción" required>
+    <button type="submit">Agregar</button>
+</form>
+
+<hr>
+
+<h2>Pendientes (<span id="c1">0</span>)</h2>
+<div id="pendientes"></div>
+
+<h2>En progreso (<span id="c2">0</span>)</h2>
+<div id="progreso"></div>
+
+<h2>Completadas (<span id="c3">0</span>)</h2>
+<div id="completadas"></div>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
